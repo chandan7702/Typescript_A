@@ -1,0 +1,12 @@
+interface User {
+  firstName: string;
+  lastName: string;
+}
+
+function greetUser(user: User): string {
+  return `Hello, ${user.firstName} ${user.lastName}!`;
+}
+
+const user: User = { firstName: "Sara", lastName: "Ali" };
+
+console.log(greetUser(user));
